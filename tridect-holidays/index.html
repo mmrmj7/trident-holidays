@@ -1,0 +1,615 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tridect Holidays — Curated Tours &amp; Travel Packages</title>
+  <meta
+    name="description"
+    content="Plan your next unforgettable getaway with Tridect Holidays. Custom domestic &amp; international holiday packages, verified stays, and 24/7 travel support. Call 8005792310."
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Header / Navigation -->
+  <header class="site-header" id="siteHeader">
+    <div class="container nav-wrap">
+      <a href="#home" class="brand" aria-label="Tridect Holidays Home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 32 32" width="28" height="28" fill="none">
+            <circle cx="16" cy="16" r="14" stroke="currentColor" stroke-width="2" />
+            <path d="M16 5L19.5 16L16 27L12.5 16L16 5Z" fill="#E06D3B" />
+            <path d="M5 16L16 12.5L27 16L16 19.5L5 16Z" fill="currentColor" fill-opacity="0.9" />
+            <circle cx="16" cy="16" r="2.2" fill="#FAF7F2" />
+          </svg>
+        </span>
+        <span class="brand-text">
+          <strong>Tridect</strong> Holidays
+        </span>
+      </a>
+
+      <nav class="nav-links" id="navLinks" aria-label="Primary Navigation">
+        <a href="#destinations">Destinations</a>
+        <a href="#packages">Packages</a>
+        <a href="#why-us">Why Us</a>
+        <a href="#contact">Contact</a>
+        <a href="tel:8005792310" class="nav-call-mobile">
+          Call 8005792310
+        </a>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="tel:8005792310" class="btn btn-call" aria-label="Call Tridect Holidays at 8005792310">
+          <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.86 19.86 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.86 19.86 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.9.33 1.78.63 2.62a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.46-1.2a2 2 0 0 1 2.11-.45c.84.3 1.72.51 2.62.63A2 2 0 0 1 22 16.92z"/>
+          </svg>
+          <span>8005792310</span>
+        </a>
+
+        <button
+          class="menu-toggle"
+          id="menuToggle"
+          type="button"
+          aria-label="Toggle navigation menu"
+          aria-expanded="false"
+          aria-controls="navLinks"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+      <div class="hero-bg" aria-hidden="true">
+        <img src="assets/hero.jpg" alt="" class="hero-img" />
+        <div class="hero-scrim"></div>
+      </div>
+
+      <div class="container hero-content">
+        <p class="hero-eyebrow">Your Trusted Travel Partner</p>
+        <h1>Explore Beyond the Ordinary</h1>
+        <p class="hero-subtitle">
+          Handcrafted holiday packages, handpicked stays, and hassle-free itineraries
+          across India&rsquo;s most loved escapes. Plan your next journey with
+          <strong>Tridect Holidays</strong>.
+        </p>
+
+        <div class="hero-ctas">
+          <a href="#packages" class="btn btn-primary">Explore Packages</a>
+          <a href="tel:8005792310" class="btn btn-outline-light">
+            Call Now: 8005792310
+          </a>
+        </div>
+
+        <!-- Quick Trip Planner Bar -->
+        <form class="planner-bar" id="plannerForm" aria-label="Quick trip inquiry bar">
+          <div class="planner-field">
+            <label for="planDest">Destination</label>
+            <input
+              type="text"
+              id="planDest"
+              name="destination"
+              placeholder="Goa, Kashmir, Kerala..."
+              list="destSuggestions"
+            />
+            <datalist id="destSuggestions">
+              <option value="Goa"></option>
+              <option value="Kashmir"></option>
+              <option value="Kerala Backwaters"></option>
+              <option value="Jaipur &amp; Rajasthan"></option>
+              <option value="Manali &amp; Solang"></option>
+              <option value="Andaman Islands"></option>
+            </datalist>
+          </div>
+          <div class="planner-field">
+            <label for="planDate">Travel Date</label>
+            <input type="date" id="planDate" name="date" />
+          </div>
+          <div class="planner-field">
+            <label for="planGuests">Travelers</label>
+            <select id="planGuests" name="guests">
+              <option value="2 Travelers">2 Travelers</option>
+              <option value="1 Traveler">1 Traveler</option>
+              <option value="3–4 Travelers">3–4 Travelers</option>
+              <option value="5+ Group">5+ Group</option>
+            </select>
+          </div>
+          <button type="submit" class="btn btn-primary planner-submit">
+            Get Quote
+          </button>
+        </form>
+      </div>
+    </section>
+
+    <!-- Trust Metrics Strip -->
+    <section class="stats-strip" aria-label="Tridect Holidays highlights">
+      <div class="container stats-grid">
+        <div class="stat-item">
+          <strong>50+</strong>
+          <span>Curated Destinations</span>
+        </div>
+        <div class="stat-item">
+          <strong>100%</strong>
+          <span>Custom Itineraries</span>
+        </div>
+        <div class="stat-item">
+          <strong>24/7</strong>
+          <span>On-Trip Support</span>
+        </div>
+        <div class="stat-item">
+          <a href="tel:8005792310" class="stat-phone">
+            <strong>8005792310</strong>
+            <span>Direct Travel Desk</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Popular Destinations -->
+    <section class="section" id="destinations">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">Top Picks</p>
+            <h2>Popular Destinations</h2>
+            <p class="section-sub">
+              Filter by vibe and pick your next escape. Every itinerary can be customized to your dates and budget.
+            </p>
+          </div>
+
+          <div class="filter-tabs" role="tablist" aria-label="Filter destinations by category">
+            <button class="filter-btn active" type="button" data-filter="all" role="tab" aria-selected="true">All</button>
+            <button class="filter-btn" type="button" data-filter="beach" role="tab" aria-selected="false">Beaches</button>
+            <button class="filter-btn" type="button" data-filter="mountain" role="tab" aria-selected="false">Mountains</button>
+            <button class="filter-btn" type="button" data-filter="heritage" role="tab" aria-selected="false">Heritage</button>
+          </div>
+        </div>
+
+        <div class="dest-grid" id="destGrid">
+          <!-- Goa -->
+          <article class="dest-card" data-category="beach" data-id="goa">
+            <div class="dest-media">
+              <img src="assets/goa.jpg" alt="Golden coastline and palm trees in Goa at sunset" loading="lazy" />
+              <span class="badge">Beach</span>
+            </div>
+            <div class="dest-body">
+              <div class="dest-meta">
+                <span>4 Days / 3 Nights</span>
+                <span class="price">From &#8377;12,999</span>
+              </div>
+              <h3>Goa Coastal Escape</h3>
+              <p>Sun-drenched beaches, boutique seaside stays, water sports, and vibrant North &amp; South Goa tours.</p>
+              <div class="card-actions">
+                <button type="button" class="btn btn-soft" data-view-details="goa">View Itinerary</button>
+                <button type="button" class="btn btn-link" data-inquire="Goa Coastal Escape">Inquire &rarr;</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Kashmir -->
+          <article class="dest-card" data-category="mountain" data-id="kashmir">
+            <div class="dest-media">
+              <img src="assets/kashmir.jpg" alt="Wooden shikara boat gliding on Dal Lake in Kashmir with snow-capped mountains" loading="lazy" />
+              <span class="badge">Mountains</span>
+            </div>
+            <div class="dest-body">
+              <div class="dest-meta">
+                <span>5 Days / 4 Nights</span>
+                <span class="price">From &#8377;18,499</span>
+              </div>
+              <h3>Kashmir Valley Magic</h3>
+              <p>Srinagar houseboats, serene Dal Lake shikara rides, Gulmarg meadows, and scenic Pahalgam valleys.</p>
+              <div class="card-actions">
+                <button type="button" class="btn btn-soft" data-view-details="kashmir">View Itinerary</button>
+                <button type="button" class="btn btn-link" data-inquire="Kashmir Valley Magic">Inquire &rarr;</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Kerala -->
+          <article class="dest-card" data-category="beach" data-id="kerala">
+            <div class="dest-media">
+              <img src="assets/kerala.jpg" alt="Traditional wooden houseboat on calm palm-lined backwaters in Kerala" loading="lazy" />
+              <span class="badge">Nature &amp; Coast</span>
+            </div>
+            <div class="dest-body">
+              <div class="dest-meta">
+                <span>5 Days / 4 Nights</span>
+                <span class="price">From &#8377;16,999</span>
+              </div>
+              <h3>Kerala Backwaters</h3>
+              <p>Lush Munnar tea hills, tranquil Alleppey houseboat stays, and golden Kovalam evenings.</p>
+              <div class="card-actions">
+                <button type="button" class="btn btn-soft" data-view-details="kerala">View Itinerary</button>
+                <button type="button" class="btn btn-link" data-inquire="Kerala Backwaters">Inquire &rarr;</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Jaipur & Rajasthan -->
+          <article class="dest-card" data-category="heritage" data-id="jaipur">
+            <div class="dest-media">
+              <img src="assets/jaipur.jpg" alt="Grand sandstone fort palace overlooking hills in Jaipur, Rajasthan" loading="lazy" />
+              <span class="badge">Heritage</span>
+            </div>
+            <div class="dest-body">
+              <div class="dest-meta">
+                <span>4 Days / 3 Nights</span>
+                <span class="price">From &#8377;11,499</span>
+              </div>
+              <h3>Royal Jaipur &amp; Rajasthan</h3>
+              <p>Majestic forts, heritage havelis, lively bazaars, and authentic Rajasthani cultural evenings.</p>
+              <div class="card-actions">
+                <button type="button" class="btn btn-soft" data-view-details="jaipur">View Itinerary</button>
+                <button type="button" class="btn btn-link" data-inquire="Royal Jaipur &amp; Rajasthan">Inquire &rarr;</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Manali -->
+          <article class="dest-card" data-category="mountain" data-id="manali">
+            <div class="dest-media">
+              <img src="assets/manali.jpg" alt="Pine forest valley with snowy Himalayan peaks in Manali" loading="lazy" />
+              <span class="badge">Mountains</span>
+            </div>
+            <div class="dest-body">
+              <div class="dest-meta">
+                <span>5 Days / 4 Nights</span>
+                <span class="price">From &#8377;13,999</span>
+              </div>
+              <h3>Manali &amp; Solang Valley</h3>
+              <p>Snow-dusted Himalayan vistas, Solang adventure rides, Atal Tunnel drives, and cozy cafe streets.</p>
+              <div class="card-actions">
+                <button type="button" class="btn btn-soft" data-view-details="manali">View Itinerary</button>
+                <button type="button" class="btn btn-link" data-inquire="Manali &amp; Solang Valley">Inquire &rarr;</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Andaman -->
+          <article class="dest-card" data-category="beach" data-id="andaman">
+            <div class="dest-media">
+              <img src="assets/andaman.jpg" alt="Turquoise tropical water and white sand beach in the Andaman Islands" loading="lazy" />
+              <span class="badge">Island</span>
+            </div>
+            <div class="dest-body">
+              <div class="dest-meta">
+                <span>6 Days / 5 Nights</span>
+                <span class="price">From &#8377;24,999</span>
+              </div>
+              <h3>Andaman Island Bliss</h3>
+              <p>Crystal-clear turquoise lagoons, Radhanagar Beach sunsets, snorkeling reefs, and island-hopping ferries.</p>
+              <div class="card-actions">
+                <button type="button" class="btn btn-soft" data-view-details="andaman">View Itinerary</button>
+                <button type="button" class="btn btn-link" data-inquire="Andaman Island Bliss">Inquire &rarr;</button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Holiday Packages -->
+    <section class="section section-alt" id="packages">
+      <div class="container">
+        <div class="section-head centered">
+          <p class="eyebrow">Signature Deals</p>
+          <h2>Holiday Packages</h2>
+          <p class="section-sub">
+            Transparent pricing with stays, sightseeing, and private transfers included. Speak with us to tailor any package.
+          </p>
+        </div>
+
+        <div class="pkg-grid">
+          <div class="pkg-card">
+            <span class="pkg-tag">Best for Couples</span>
+            <h3>Romantic Honeymoon</h3>
+            <p class="pkg-price">&#8377;22,999 <span>/ couple</span></p>
+            <p class="pkg-desc">Ideal for Goa, Manali, or Kerala backwater escapes with intimate boutique stays.</p>
+            <ul class="pkg-list">
+              <li>3 Nights / 4 Days deluxe room stay</li>
+              <li>Daily breakfast &amp; candlelight dinner</li>
+              <li>Private cab sightseeing &amp; airport pickup</li>
+              <li>Complimentary room decor on arrival</li>
+            </ul>
+            <button type="button" class="btn btn-outline-dark pkg-btn" data-inquire="Romantic Honeymoon Package">
+              Request This Package
+            </button>
+          </div>
+
+          <div class="pkg-card featured">
+            <span class="pkg-tag accent">Most Popular</span>
+            <h3>Family Holiday Retreat</h3>
+            <p class="pkg-price">&#8377;14,999 <span>/ person</span></p>
+            <p class="pkg-desc">Relaxed pacing, family-friendly hotels, and seamless transfers for stress-free memories.</p>
+            <ul class="pkg-list">
+              <li>4 Nights / 5 Days verified 4-star stays</li>
+              <li>Breakfast &amp; dinner included daily</li>
+              <li>Private AC SUV for all local tours</li>
+              <li>Dedicated trip coordinator on 8005792310</li>
+            </ul>
+            <button type="button" class="btn btn-primary pkg-btn" data-inquire="Family Holiday Retreat">
+              Book / Get Custom Quote
+            </button>
+          </div>
+
+          <div class="pkg-card">
+            <span class="pkg-tag">Friends &amp; Groups</span>
+            <h3>Adventure Escape</h3>
+            <p class="pkg-price">&#8377;10,999 <span>/ person</span></p>
+            <p class="pkg-desc">Built for college crews, office offsites, and thrill seekers chasing mountains or coasts.</p>
+            <ul class="pkg-list">
+              <li>3 Nights / 4 Days resort or camp stay</li>
+              <li>Guided sightseeing &amp; bonfire evening</li>
+              <li>Group discounts for 6+ travelers</li>
+              <li>Flexible departure dates &amp; pickups</li>
+            </ul>
+            <button type="button" class="btn btn-outline-dark pkg-btn" data-inquire="Adventure Escape Group Package">
+              Plan Group Trip
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Why Choose Us -->
+    <section class="section" id="why-us">
+      <div class="container">
+        <div class="section-head centered">
+          <p class="eyebrow">Why Tridect Holidays</p>
+          <h2>Travel Without the Stress</h2>
+          <p class="section-sub">
+            From your very first call to the moment you land back home, we handle the details so you enjoy the journey.
+          </p>
+        </div>
+
+        <div class="features-grid">
+          <div class="feature-card">
+            <div class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="12" r="10"/><polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"/>
+              </svg>
+            </div>
+            <h3>Tailored Itineraries</h3>
+            <p>Every plan is built around your pace, interests, and preferred dates—never a rigid one-size-fits-all schedule.</p>
+          </div>
+
+          <div class="feature-card">
+            <div class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+              </svg>
+            </div>
+            <h3>Verified Stays &amp; Cabs</h3>
+            <p>We partner only with trusted hotels, clean vehicles, and courteous local drivers for total peace of mind.</p>
+          </div>
+
+          <div class="feature-card">
+            <div class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <line x1="12" y1="1" x2="12" y2="23"/><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/>
+              </svg>
+            </div>
+            <h3>Clear, Honest Pricing</h3>
+            <p>Upfront quotes with no hidden surprises—know exactly what&rsquo;s covered before you confirm your booking.</p>
+          </div>
+
+          <div class="feature-card">
+            <div class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.86 19.86 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.86 19.86 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.9.33 1.78.63 2.62a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.46-1.2a2 2 0 0 1 2.11-.45c.84.3 1.72.51 2.62.63A2 2 0 0 1 22 16.92z"/>
+              </svg>
+            </div>
+            <h3>24/7 On-Trip Support</h3>
+            <p>Need help on the road? Our travel desk is just one call away at <a href="tel:8005792310">8005792310</a>.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact / Inquiry Section -->
+    <section class="section section-contact" id="contact">
+      <div class="container contact-grid">
+        <div class="contact-info">
+          <p class="eyebrow light">Plan Your Trip</p>
+          <h2>Let&rsquo;s Talk About Your Next Holiday</h2>
+          <p class="contact-lead">
+            Have a destination in mind or need suggestions? Call us directly or send an inquiry and we&rsquo;ll get back with a custom itinerary.
+          </p>
+
+          <div class="contact-cards">
+            <a href="tel:8005792310" class="contact-pill">
+              <span class="pill-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.86 19.86 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.86 19.86 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.9.33 1.78.63 2.62a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.46-1.2a2 2 0 0 1 2.11-.45c.84.3 1.72.51 2.62.63A2 2 0 0 1 22 16.92z"/>
+                </svg>
+              </span>
+              <span>
+                <small>Call Us Anytime</small>
+                <strong>8005792310</strong>
+              </span>
+            </a>
+
+            <a
+              href="https://wa.me/918005792310?text=Hello%20Tridect%20Holidays%2C%20I%20would%20like%20to%20plan%20a%20trip."
+              target="_blank"
+              rel="noopener noreferrer"
+              class="contact-pill whatsapp"
+            >
+              <span class="pill-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/>
+                </svg>
+              </span>
+              <span>
+                <small>Chat on WhatsApp</small>
+                <strong>8005792310</strong>
+              </span>
+            </a>
+          </div>
+
+          <p class="contact-hours">
+            <strong>Support Hours:</strong> Mon &ndash; Sun, 9:00 AM &ndash; 9:00 PM IST
+          </p>
+        </div>
+
+        <form class="inquiry-form" id="inquiryForm" novalidate>
+          <h3>Request a Free Quote</h3>
+          <p class="form-sub">Fill in your details and we&rsquo;ll reach out promptly.</p>
+
+          <div class="form-row">
+            <div class="field">
+              <label for="inqName">Full Name *</label>
+              <input type="text" id="inqName" name="name" placeholder="Your name" required />
+            </div>
+            <div class="field">
+              <label for="inqPhone">Phone Number *</label>
+              <input type="tel" id="inqPhone" name="phone" placeholder="10-digit mobile number" required />
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="field">
+              <label for="inqDest">Destination / Package *</label>
+              <input type="text" id="inqDest" name="destination" placeholder="e.g., Kashmir, Goa, Honeymoon" required />
+            </div>
+            <div class="field">
+              <label for="inqDate">Preferred Date</label>
+              <input type="date" id="inqDate" name="date" />
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="inqGuests">Number of Travelers</label>
+            <select id="inqGuests" name="guests">
+              <option value="2 Travelers">2 Travelers</option>
+              <option value="1 Traveler">1 Traveler</option>
+              <option value="3–4 Travelers">3–4 Travelers</option>
+              <option value="5+ Group">5+ Group</option>
+            </select>
+          </div>
+
+          <div class="field">
+            <label for="inqMsg">Notes / Preferences</label>
+            <textarea id="inqMsg" name="message" rows="3" placeholder="Budget range, hotel preference, special requests..."></textarea>
+          </div>
+
+          <div class="form-actions">
+            <button type="submit" class="btn btn-primary btn-block">Submit Inquiry</button>
+            <button type="button" class="btn btn-whatsapp btn-block" id="sendWhatsappBtn">
+              Send via WhatsApp
+            </button>
+          </div>
+
+          <p class="form-feedback" id="formFeedback" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="#home" class="brand light">
+          <span class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 32 32" width="26" height="26" fill="none">
+              <circle cx="16" cy="16" r="14" stroke="currentColor" stroke-width="2" />
+              <path d="M16 5L19.5 16L16 27L12.5 16L16 5Z" fill="#E06D3B" />
+              <path d="M5 16L16 12.5L27 16L16 19.5L5 16Z" fill="currentColor" />
+              <circle cx="16" cy="16" r="2.2" fill="#0B3B45" />
+            </svg>
+          </span>
+          <span class="brand-text"><strong>Tridect</strong> Holidays</span>
+        </a>
+        <p>Curated domestic &amp; international holiday packages crafted for comfort, joy, and unforgettable memories.</p>
+      </div>
+
+      <div>
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#destinations">Destinations</a></li>
+          <li><a href="#packages">Packages</a></li>
+          <li><a href="#why-us">Why Choose Us</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4>Popular Trips</h4>
+        <ul>
+          <li><a href="#destinations">Goa Beach Escapes</a></li>
+          <li><a href="#destinations">Kashmir Valley Tours</a></li>
+          <li><a href="#destinations">Kerala Backwaters</a></li>
+          <li><a href="#destinations">Jaipur &amp; Rajasthan</a></li>
+          <li><a href="#destinations">Manali &amp; Andaman</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4>Contact Us</h4>
+        <ul>
+          <li>Phone: <a href="tel:8005792310">8005792310</a></li>
+          <li>
+            <a href="https://wa.me/918005792310" target="_blank" rel="noopener noreferrer">
+              WhatsApp: 8005792310
+            </a>
+          </li>
+          <li>Open Daily: 9 AM &ndash; 9 PM IST</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p>&copy; <span id="year">2026</span> Tridect Holidays. All rights reserved.</p>
+      <p>Call <a href="tel:8005792310">8005792310</a> to book your next adventure.</p>
+    </div>
+  </footer>
+
+  <!-- Itinerary Modal -->
+  <div class="modal-backdrop" id="itineraryModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" hidden>
+    <div class="modal-card">
+      <button type="button" class="modal-close" id="modalClose" aria-label="Close itinerary details">&times;</button>
+      <div class="modal-img-wrap">
+        <img id="modalImg" src="" alt="" />
+      </div>
+      <div class="modal-content">
+        <div class="modal-meta">
+          <span id="modalDuration"></span>
+          <strong id="modalPrice"></strong>
+        </div>
+        <h3 id="modalTitle"></h3>
+        <p id="modalSummary"></p>
+        <h4>Trip Highlights</h4>
+        <ul id="modalHighlights" class="modal-list"></ul>
+        <div class="modal-actions">
+          <button type="button" class="btn btn-primary" id="modalInquireBtn">Inquire About This Trip</button>
+          <a href="tel:8005792310" class="btn btn-outline-dark">Call 8005792310</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Floating Call CTA (Mobile friendly) -->
+  <a href="tel:8005792310" class="floating-call" aria-label="Call Tridect Holidays on 8005792310">
+    <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.86 19.86 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.86 19.86 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.9.33 1.78.63 2.62a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.46-1.2a2 2 0 0 1 2.11-.45c.84.3 1.72.51 2.62.63A2 2 0 0 1 22 16.92z"/>
+    </svg>
+    <span>Call 8005792310</span>
+  </a>
+
+  <script src="script.js"></script>
+</body>
+</html>
